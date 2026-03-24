@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0a0a0a;
+  --foreground: #ededed;
+  
+  /* Dota 2 Theme Colors */
+  --dota-red: #c23528;
+  --dota-red-hover: #e04536;
+  --dota-dark: #121517;
+  --dota-darker: #0d1012;
+  --dota-surface: #1e2328;
+  --dota-surface-hover: #2a3138;
+  --dota-border: #2a3239;
+  --dota-text-muted: #8b9ca6;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-dota-red: var(--dota-red);
+  --color-dota-red-hover: var(--dota-red-hover);
+  --color-dota-dark: var(--dota-dark);
+  --color-dota-darker: var(--dota-darker);
+  --color-dota-surface: var(--dota-surface);
+  --color-dota-surface-hover: var(--dota-surface-hover);
+  --color-border: var(--dota-border);
+  --color-muted: var(--dota-text-muted);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--dota-darker);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+/* Base utility classes */
+@layer utilities {
+  .text-shadow {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+  }
+}
